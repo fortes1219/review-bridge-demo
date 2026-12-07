@@ -1,0 +1,7 @@
+dist/
+coverage/
+playwright-report/
+test-results/
+.review-bridge/
+package-lock.json
+review-bridge-starship-demo-plan.md

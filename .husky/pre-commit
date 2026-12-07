@@ -1,0 +1,1 @@
+git diff --cached --check && npm run lint && npm run format:check
