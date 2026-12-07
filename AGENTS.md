@@ -2,6 +2,12 @@
 
 This Vue and TypeScript project is the Starship Odyssey demo. Use Vue Router for navigation and TanStack Store for shared client state. Keep the three scroll scenes under one feature and one Three.js canvas, renderer, scene, and render loop.
 
+## Language
+
+Use English for all demo work and artifacts, including user-facing copy, documentation, and Review Bridge work orders from the first draft through delivery. Write work order titles, scope, acceptance criteria, verification evidence, reviewer notes, and result files in English. Direct conversations with the project owner may use Chinese.
+
+Set the Review Bridge project locale to `en` in `.review-bridge/bridge.json` and draft work orders from `.review-bridge/work-packages/TEMPLATE.md`.
+
 ## Writing rules
 
 Open the skills relevant to the change before editing or reviewing. Examples use the demo's domain and can be applied directly in this repository.
