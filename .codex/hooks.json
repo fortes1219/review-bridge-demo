@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$(git rev-parse --show-toplevel)/.codex/hooks/commit-gate.mjs\"",
+            "timeout": 10,
+            "statusMessage": "Reading commit authorization"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|exec_command|mcp__.*github.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$(git rev-parse --show-toplevel)/.codex/hooks/commit-gate.mjs\"",
+            "timeout": 10,
+            "onFailure": "block",
+            "statusMessage": "Checking commit authorization"
+          }
+        ]
+      }
+    ]
+  }
+}

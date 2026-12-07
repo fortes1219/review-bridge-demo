@@ -29,3 +29,9 @@ Run `npm run lint:fix` for ESLint autofixes or `npm run format` to apply Prettie
 See [AGENTS.md](AGENTS.md) for the project writing rules and the runtime checks for motion and memory changes.
 
 The baseline includes `@tanstack/vue-store` for client state, along with Three.js and GSAP for the planned scene and animation work.
+
+## Codex commit authorization
+
+In local Codex, trust this project and review the two project hooks in `/hooks` or the desktop Hooks settings. Request a commit with a final `(commit)` marker, for example `Commit the reviewed changes (commit)`. The permission applies to that user turn. The hook stores the turn ID in the local Codex data directory.
+
+The hook checks direct Git commands and GitHub tools that create commits. Codex CLI 0.171.0 can continue if a hook fails to launch or times out. Keep Git metadata protected by the Codex sandbox when other tools can launch commands or write Git refs. Husky still runs the repository's Git checks when a commit proceeds.

@@ -14,10 +14,12 @@ Open the skills relevant to the change before editing or reviewing. Examples use
 | Sass, design tokens, or responsive styles                | [demo-scss-tokens](.agents/skills/demo-scss-tokens/SKILL.md)                   |
 | Config-driven templates or visual variants               | [demo-template-rendering](.agents/skills/demo-template-rendering/SKILL.md)     |
 | WebGL, scroll animation, heap, or transition performance | [demo-motion-performance](.agents/skills/demo-motion-performance/SKILL.md)     |
+| Work order planning, debugging, review, or delivery      | [demo-engineering-practice](.agents/skills/demo-engineering-practice/SKILL.md) |
 
 ## Review Bridge and verification
 
 - The demo implementation runs through Review Bridge after human approval of its authorization card. Apply these rules within the assigned work order. The reviewer remains read-only and checks the delivery evidence.
 - Use `npm run verify` for delivery and keep its checks effective. If a work order replaces starter UI, update the affected tests to assert the replacement behavior while preserving meaningful coverage.
 - Report failed or unrun checks and any unresolved concerns. A human owner approves the result. Git commits, pushes, merges, and releases require explicit authorization from that owner.
+- For Codex, create commits only when the current user message explicitly asks for a commit and ends with the exact marker `(commit)`. Authorization applies to that turn. Keep the project hook and local sandbox in force, and keep other Git actions subject to their own authorization.
 - Put only public-safe content in Git. Keep credentials, private paths and notes, and raw traces or profiling captures outside tracked files.
